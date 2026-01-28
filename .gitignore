@@ -1,0 +1,13 @@
+target
+node_modules
+.anchor
+test-ledger
+solana/receipt_program/authority.json
+demo/report.md
+demo/report.json
+/tmp/receipt-service.log
+/tmp/receipt-health.json
+.cargo/
+!.cargo/config.toml
+!.cargo/config
+context-full-*.xml

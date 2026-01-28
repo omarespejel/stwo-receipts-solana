@@ -1,0 +1,18 @@
+[workspace]
+members = ["programs/receipt_program"]
+
+[programs.localnet]
+receipt_program = "Fg6PaFpoGXkYsidMpWTK6W2BeZ7FEfcYkgMQi9Z6xCU"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "npm test"
+
+[test]
+startup_wait = 15000
+
+[test.validator]
+ledger = ".anchor/test-ledger-2"

@@ -1,0 +1,20 @@
+[package]
+name = "receipt_program"
+version = "0.1.0"
+description = "Receipt storage program for proof artifacts"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+anchor-lang = "0.32.1"
+light-sdk = { version = "0.19.0", features = ["anchor", "v2"] }
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build"]

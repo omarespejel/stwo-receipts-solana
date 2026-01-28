@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Receipt Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Cross-Ecosystem Privacy Bridge</h1>
+        <p class="subtitle">Cairo/S-two proof → receipt → Solana gate</p>
+        <div class="tags">
+          <span class="tag">client-side proving</span>
+          <span class="tag">privacy receipts</span>
+          <span class="tag">Solana PDA anchor</span>
+        </div>
+      </header>
+
+      <section class="panel hero">
+        <h2>Ambitious goal</h2>
+        <p>
+          Prove a private statement on-device, then use Solana to gate access
+          without exposing sensitive inputs. The receipt is small, verifiable,
+          and reusable across apps.
+        </p>
+        <ul class="bullets">
+          <li>Private balance check: balance ≥ threshold</li>
+          <li>Commitment membership in a Poseidon Merkle root</li>
+          <li>Nullifier output for future replay protection</li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>Bridge flow</h2>
+        <div class="flow">
+          <img
+            src="./diagram.svg"
+            class="diagram"
+            alt="Client proof to Solana receipt flow"
+          />
+          <div class="flow-notes">
+            <p>
+              Client proves a Cairo program with S-two. A receipt is generated,
+              verified off-chain, and anchored on Solana in a PDA so apps can
+              gate access with simple account reads.
+            </p>
+            <p class="small">
+              The demo uses a fixed 2-level Poseidon path. Upgrade to a full
+              Merkle path for production.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Proof snapshot</h2>
+        <div id="summary" class="summary-grid">Loading…</div>
+      </section>
+
+      <section class="panel">
+        <h2>Status</h2>
+        <div id="status" class="status">Loading report…</div>
+      </section>
+
+      <section class="panel">
+        <h2>Receipt</h2>
+        <pre id="receipt"></pre>
+      </section>
+
+      <section class="panel">
+        <h2>Solana Payload</h2>
+        <pre id="payload"></pre>
+      </section>
+
+      <section class="panel">
+        <h2>Verifier Service</h2>
+        <pre id="health"></pre>
+      </section>
+
+      <section class="panel">
+        <h2>Demo Commands</h2>
+        <div class="command-list">
+          <code>./scripts/demo.sh</code>
+          <code>./scripts/serve_demo.sh</code>
+        </div>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>

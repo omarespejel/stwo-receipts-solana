@@ -1,0 +1,158 @@
+:root {
+  color-scheme: light dark;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0e0f12;
+  color: #eaeef5;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+header {
+  margin-bottom: 24px;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: 32px;
+}
+
+.subtitle {
+  margin: 0 0 12px;
+  color: #c3cad6;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #0c0d10;
+  border: 1px solid #1f222a;
+  color: #9ca6b5;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.panel {
+  background: #16181d;
+  border: 1px solid #242731;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  margin-top: 0;
+  color: #d8dee9;
+}
+
+.bullets {
+  margin: 12px 0 0;
+  padding-left: 18px;
+  color: #c3cad6;
+}
+
+.bullets li {
+  margin-bottom: 6px;
+}
+
+.flow {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+}
+
+@media (max-width: 800px) {
+  .flow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.diagram {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #1f222a;
+  background: #0c0d10;
+}
+
+.flow-notes p {
+  margin-top: 0;
+  color: #c3cad6;
+}
+
+.small {
+  font-size: 13px;
+  color: #98a2b3;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.summary-item {
+  background: #0c0d10;
+  border: 1px solid #1f222a;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.summary-item span {
+  display: block;
+  font-size: 12px;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+.summary-item strong {
+  font-size: 14px;
+  color: #e2e8f0;
+  word-break: break-all;
+}
+
+.status {
+  font-weight: 600;
+  color: #8df59a;
+}
+
+pre {
+  background: #0c0d10;
+  padding: 12px;
+  border-radius: 10px;
+  overflow-x: auto;
+  border: 1px solid #1f222a;
+  color: #cdd6f4;
+}
+
+code {
+  display: inline-block;
+  padding: 6px 10px;
+  background: #0c0d10;
+  border-radius: 8px;
+  border: 1px solid #1f222a;
+  color: #cdd6f4;
+}
+
+.command-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

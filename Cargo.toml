@@ -1,0 +1,6 @@
+[workspace]
+members = [
+  "crates/receipt-cli",
+  "crates/receipt-service",
+]
+resolver = "2"
